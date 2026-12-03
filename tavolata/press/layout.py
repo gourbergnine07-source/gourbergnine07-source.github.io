@@ -52,7 +52,7 @@ UI = {
    icon_c="App 圖示 · PNG 1024 × 1024", chef_c="吉祥物主廚 · PNG",
    contact_p="採訪、詢問或索取更多素材：", dateline="義大利，2026 年 11 月", recipes="食譜", diary="開發日誌"),
 }
-NUMS = ["6", "200", "62", "8", "20"]
+NUMS = ["10", "600", "84", "8", "20"]
 
 CSS = """
 :root{--cream:#f7f1e8;--paper:#fffdf9;--ink:#271c17;--muted:#6f625a;--line:#e7ddd0;--tomato:#c8452f;--tomato-d:#a3361f;--deep:#2b1711;--deep2:#43231a;--olive:#5d6b39;--gold:#e2b65a}
