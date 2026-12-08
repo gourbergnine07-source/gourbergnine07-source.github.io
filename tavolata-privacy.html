@@ -46,7 +46,7 @@
   <p>Tavolata è un gioco sviluppato da Gourbergnine Rodrigue Kambire, sviluppatore indipendente con sede in Italia, titolare del trattamento dei dati. Contatto: <a href="mailto:gourbergnine07@gmail.com">gourbergnine07@gmail.com</a>.</p>
 
   <h2>2. Dati che non raccogliamo</h2>
-  <p>Tavolata non richiede la creazione di un account e non raccoglie nome, email, contatti o posizione. I progressi di gioco (livelli, monete, tegole, città restaurate) sono salvati solo sul tuo dispositivo. I messaggi di feedback e i dati di analitica descritti nelle sezioni 5 e 6 sono le uniche eccezioni.</p>
+  <p>Tavolata non richiede la creazione di un account e non raccoglie nome, email, contatti o posizione. I progressi di gioco (livelli, monete, tegole, città restaurate) sono salvati solo sul tuo dispositivo. I messaggi di feedback e i dati di analitica descritti nelle sezioni 5 e 6 sono le uniche eccezioni. Fa eccezione anche la funzione facoltativa «Amici», descritta nella sezione 7.</p>
 
   <h2>3. Pubblicità (Google AdMob)</h2>
   <p>Per mantenere il gioco gratuito mostriamo pubblicità tramite Google AdMob. Google può raccogliere l'identificativo pubblicitario del dispositivo (IDFA, solo se autorizzi il tracciamento), l'indirizzo IP, informazioni sul dispositivo, le interazioni con gli annunci e dati di diagnostica. Nell'Unione Europea, nello Spazio Economico Europeo, nel Regno Unito e in Svizzera ti chiediamo il consenso tramite il modulo di Google prima di mostrare annunci personalizzati. Se rifiuti, vedrai solo annunci non personalizzati. Maggiori informazioni: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privacy di Google</a> e <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">come Google usa i dati dei siti e delle app partner</a>.</p>
@@ -60,21 +60,28 @@
   <h2>6. Analitiche e diagnostica (Firebase)</h2>
   <p>Usiamo Firebase Analytics e Crashlytics di Google per capire come si gioca (per esempio inizio e fine di un livello, città sbloccate, video premio visti, tutorial completati, acquisti) e ricevere i rapporti sugli arresti anomali dell'app. Si tratta di dati pseudonimi, non collegati al tuo nome né alla tua email. Sono attivi su iOS e, dalla versione 1.0.2, anche su Android, per migliorare il gioco: restano attivi indipendentemente dalla scelta sulla pubblicità personalizzata e non sono usati per la pubblicità. Maggiori informazioni: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privacy di Google</a>.</p>
 
-  <h2>7. Base giuridica</h2>
+  <h2 id="amici-it">7. Amici e «Trova i tuoi amici» (facoltativo)</h2>
+  <p>Se crei un profilo nella sezione «Amici», il nostro server (Supabase, progetto «tavolata», Francoforte, Unione Europea) conserva: il nome utente e l'avatar che scegli; se hai acceso «Fatti trovare dagli altri giocatori»; la città del viaggio, il livello e la serie di giorni; la piattaforma (iOS o Android), la lingua del gioco e l'ultima volta che hai giocato; chi segui e chi ti segue; le reazioni e i regali inviati e ricevuti; i giocatori che blocchi e le segnalazioni. Non chiediamo email, password né il tuo nome vero. Il profilo è legato al tuo telefono con un codice casuale, di cui sul server salviamo solo l'impronta (hash).</p>
+  <p>Gli altri giocatori vedono solo nome utente, avatar, città, livello e serie di giorni. Se «Fatti trovare dagli altri giocatori» è acceso compari nella lista dei giocatori e in «Giocatori come te»; se è spento ti trova solo chi conosce il tuo nome utente esatto. Non esistono messaggi liberi: reazioni e regali usano solo frasi e immagini già presenti nel gioco.</p>
+  <p>«Trova i tuoi amici». <strong>Contatti del telefono</strong>: solo se tocchi il pulsante e dai il permesso. I numeri della tua rubrica vengono trasformati sul telefono in codici non reversibili (hash SHA-256) e confrontati sul server con quelli dei giocatori che hanno scelto «Fatti trovare dai tuoi contatti»: la rubrica e i codici inviati non vengono salvati. <strong>Game Center</strong> (iPhone e iPad) e <strong>Play Giochi</strong> (Android): solo se tocchi il pulsante; gli identificativi di gioco tuoi e dei tuoi amici vengono trasformati in codici sul telefono per mostrarti gli amici che giocano a Tavolata, e il tuo codice viene collegato al profilo così che anche loro possano trovarti. <strong>Il tuo numero</strong> è facoltativo: se lo inserisci nel Profilo, diventa un codice sul telefono e sul server ne salviamo solo una versione protetta da una chiave segreta (HMAC). Puoi togliere il numero e i collegamenti in qualsiasi momento.</p>
+  <p>Per la sicurezza della comunità i nomi utente passano da un filtro di parole vietate, le segnalazioni ci arrivano su un canale privato di Discord e, dopo 3 segnalazioni di giocatori diversi, il nome viene azzerato e il profilo nascosto finché non lo controlliamo. Limiti giornalieri su ricerche, reazioni e regali servono contro gli abusi. Valgono le <a href="https://gourbergnine07-source.github.io/tavolata-terms.html#community">regole della comunità</a>.</p>
+  <p>Base giuridica e conservazione: usi questa funzione solo se crei il profilo (esecuzione del servizio che richiedi); la ricerca nei contatti si basa sul tuo consenso, cioè il permesso che dai al telefono. I dati restano finché non elimini il profilo: Amici › Profilo › «Elimina il profilo amici» cancella subito dal server il profilo e tutti i dati collegati. Questi dati non vengono venduti né usati per la pubblicità.</p>
+
+  <h2>8. Base giuridica</h2>
   <p>Trattiamo i dati sulla base del tuo consenso (annunci personalizzati e tracciamento), dell'esecuzione del contratto (acquisti in-app) e del legittimo interesse (sicurezza, prevenzione delle frodi, annunci non personalizzati, statistiche di utilizzo e rapporti sugli arresti anomali, per migliorare il gioco e correggere i bug).</p>
 
-  <h2>8. Conservazione</h2>
+  <h2>9. Conservazione</h2>
   <p>I dati salvati sul dispositivo restano lì finché non disinstalli l'app. I dati trattati da Google, RevenueCat e Supabase sono conservati secondo le rispettive informative.</p>
 
-  <h2>9. I tuoi diritti</h2>
+  <h2>10. I tuoi diritti</h2>
   <p>Hai diritto di accedere ai tuoi dati, rettificarli, cancellarli, opporti al trattamento e revocare il consenso in qualsiasi momento. Puoi modificare il consenso agli annunci in Impostazioni › Gestisci consenso privacy all'interno del gioco e il tracciamento in Impostazioni iOS › Privacy e sicurezza › Tracciamento. Puoi anche presentare reclamo al Garante per la protezione dei dati personali. Per qualsiasi richiesta scrivi a <a href="mailto:gourbergnine07@gmail.com">gourbergnine07@gmail.com</a>.</p>
 
-  <h2>10. Minori</h2>
+  <h2>11. Minori</h2>
   <p>Tavolata non è destinata a bambini di età inferiore a 13 anni e non raccogliamo consapevolmente dati di minori di questa età. Se ritieni che un minore ci abbia fornito dati, contattaci e li cancelleremo.</p>
 
-  <h2>11. Modifiche</h2>
+  <h2>12. Modifiche</h2>
   <p>Potremmo aggiornare questa informativa. Le modifiche saranno pubblicate su questa pagina con la nuova data di aggiornamento.</p>
-  <p class="updated">Ultimo aggiornamento: 20 novembre 2026</p>
+  <p class="updated">Ultimo aggiornamento: 8 dicembre 2026</p>
 </section>
 
 <!-- ENGLISH -->
@@ -83,7 +90,7 @@
   <p>Tavolata is a game developed by Gourbergnine Rodrigue Kambire, an independent developer based in Italy, who is the data controller. Contact: <a href="mailto:gourbergnine07@gmail.com">gourbergnine07@gmail.com</a>.</p>
 
   <h2>2. Data we do not collect</h2>
-  <p>Tavolata does not require an account and does not collect your name, email, contacts or location. Your game progress (levels, coins, roof tiles, restored cities) is stored only on your device. Feedback messages and the analytics data described in sections 5 and 6 are the only exceptions.</p>
+  <p>Tavolata does not require an account and does not collect your name, email, contacts or location. Your game progress (levels, coins, roof tiles, restored cities) is stored only on your device. Feedback messages and the analytics data described in sections 5 and 6 are the only exceptions. The optional «Friends» feature, described in section 7, is also an exception.</p>
 
   <h2>3. Advertising (Google AdMob)</h2>
   <p>To keep the game free, we show ads through Google AdMob. Google may collect your device's advertising identifier (IDFA, only if you allow tracking), IP address, device information, ad interactions and diagnostic data. In the European Union, the European Economic Area, the United Kingdom and Switzerland, we ask for your consent through Google's consent form before showing personalized ads. If you decline, you will only see non-personalized ads. Learn more: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">how Google uses data from partner sites and apps</a>.</p>
@@ -97,21 +104,28 @@
   <h2>6. Analytics and diagnostics (Firebase)</h2>
   <p>We use Google's Firebase Analytics and Crashlytics to understand how the game is played (for example level starts and completions, cities unlocked, rewarded videos watched, tutorials finished, purchases) and to receive crash reports. These are pseudonymous data, not linked to your name or email. They are active on iOS and, starting with version 1.0.2, on Android as well, to improve the game: they stay active regardless of your choice on personalized advertising and are not used for advertising. Learn more: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</p>
 
-  <h2>7. Legal basis</h2>
+  <h2 id="amici-en">7. Friends and «Find your friends» (optional)</h2>
+  <p>If you create a profile in the «Friends» section, our server (Supabase, project «tavolata», Frankfurt, European Union) stores: the user name and avatar you choose; whether «Let other players find me» is on; your journey city, level and day streak; your platform (iOS or Android), game language and when you last played; who you follow and who follows you; the reactions and gifts you send and receive; the players you block and your reports. We do not ask for an email, a password or your real name. The profile is tied to your phone by a random code, of which the server only keeps a fingerprint (hash).</p>
+  <p>Other players only see your user name, avatar, city, level and day streak. If «Let other players find me» is on, you appear in the players list and in «Players like you»; if it is off, only people who know your exact user name can find you. There are no free-text messages: reactions and gifts only use phrases and pictures already in the game.</p>
+  <p>«Find your friends». <strong>Phone contacts</strong>: only if you tap the button and grant permission. The numbers in your address book are turned on the phone into non-reversible codes (SHA-256 hashes) and compared on the server with those of players who chose «Let your contacts find you»: your address book and the codes sent are not stored. <strong>Game Center</strong> (iPhone and iPad) and <strong>Play Games</strong> (Android): only if you tap the button; your and your friends' game identifiers are turned into codes on the phone to show you the friends who play Tavolata, and your code is linked to your profile so they can find you too. <strong>Your phone number</strong> is optional: if you add it in your Profile, it becomes a code on the phone and the server only keeps a version protected by a secret key (HMAC). You can remove the number and the links at any time.</p>
+  <p>To keep the community safe, user names go through a banned-words filter, reports reach us on a private Discord channel and, after 3 reports from different players, the name is reset and the profile hidden until we check it. Daily limits on searches, reactions and gifts help prevent abuse. The <a href="https://gourbergnine07-source.github.io/tavolata-terms.html#community">community rules</a> apply.</p>
+  <p>Legal basis and retention: you use this feature only if you create a profile (performance of the service you request); the contacts search is based on your consent, i.e. the permission you give on your phone. The data is kept until you delete the profile: Friends › Profile › «Delete friends profile» immediately deletes the profile and all linked data from the server. This data is never sold or used for advertising.</p>
+
+  <h2>8. Legal basis</h2>
   <p>We process data based on your consent (personalized ads and tracking), the performance of a contract (in-app purchases) and our legitimate interest (security, fraud prevention, non-personalized ads, usage statistics and crash reports, to improve the game and fix bugs).</p>
 
-  <h2>8. Retention</h2>
+  <h2>9. Retention</h2>
   <p>Data stored on your device remains there until you uninstall the app. Data processed by Google, RevenueCat and Supabase is kept according to their own policies.</p>
 
-  <h2>9. Your rights</h2>
+  <h2>10. Your rights</h2>
   <p>You have the right to access, correct and delete your data, to object to processing and to withdraw your consent at any time. You can change your ad consent in the game under Settings › Manage privacy consent, and tracking in iOS Settings › Privacy &amp; Security › Tracking. You may also lodge a complaint with your local data protection authority. For any request, write to <a href="mailto:gourbergnine07@gmail.com">gourbergnine07@gmail.com</a>.</p>
 
-  <h2>10. Children</h2>
+  <h2>11. Children</h2>
   <p>Tavolata is not directed to children under 13, and we do not knowingly collect data from children under this age. If you believe a child has provided us with data, contact us and we will delete it.</p>
 
-  <h2>11. Changes</h2>
+  <h2>12. Changes</h2>
   <p>We may update this policy. Changes will be posted on this page with a new update date.</p>
-  <p class="updated">Last updated: November 20, 2026</p>
+  <p class="updated">Last updated: December 8, 2026</p>
 </section>
 
 <!-- FRANÇAIS -->
@@ -120,7 +134,7 @@
   <p>Tavolata est un jeu développé par Gourbergnine Rodrigue Kambire, développeur indépendant basé en Italie, responsable du traitement des données. Contact : <a href="mailto:gourbergnine07@gmail.com">gourbergnine07@gmail.com</a>.</p>
 
   <h2>2. Données que nous ne collectons pas</h2>
-  <p>Tavolata ne nécessite pas de compte et ne collecte ni votre nom, ni votre e-mail, ni vos contacts, ni votre position. Votre progression (niveaux, pièces, tuiles de toit, villes restaurées) est enregistrée uniquement sur votre appareil. Les messages de feedback et les données d'analyse décrits aux sections 5 et 6 sont les seules exceptions.</p>
+  <p>Tavolata ne nécessite pas de compte et ne collecte ni votre nom, ni votre e-mail, ni vos contacts, ni votre position. Votre progression (niveaux, pièces, tuiles de toit, villes restaurées) est enregistrée uniquement sur votre appareil. Les messages de feedback et les données d'analyse décrits aux sections 5 et 6 sont les seules exceptions. La fonction facultative « Amis », décrite à la section 7, fait aussi exception.</p>
 
   <h2>3. Publicité (Google AdMob)</h2>
   <p>Pour que le jeu reste gratuit, nous affichons des publicités via Google AdMob. Google peut collecter l'identifiant publicitaire de votre appareil (IDFA, uniquement si vous autorisez le suivi), votre adresse IP, des informations sur l'appareil, vos interactions avec les annonces et des données de diagnostic. Dans l'Union européenne, l'Espace économique européen, au Royaume-Uni et en Suisse, nous vous demandons votre consentement via le formulaire de Google avant d'afficher des annonces personnalisées. Si vous refusez, vous ne verrez que des annonces non personnalisées. En savoir plus : <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Règles de confidentialité de Google</a> et <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">utilisation des données des sites et applications partenaires</a>.</p>
@@ -134,21 +148,28 @@
   <h2>6. Analyses et diagnostics (Firebase)</h2>
   <p>Nous utilisons Firebase Analytics et Crashlytics de Google pour comprendre comment le jeu est joué (par exemple début et fin d'un niveau, villes débloquées, vidéos récompensées vues, tutoriels terminés, achats) et recevoir les rapports sur les plantages de l'app. Il s'agit de données pseudonymes, non liées à votre nom ni à votre e-mail. Elles sont actives sur iOS et, depuis la version 1.0.2, sur Android également, pour améliorer le jeu : elles restent actives indépendamment du choix sur la publicité personnalisée et ne sont pas utilisées pour la publicité. En savoir plus : <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Règles de confidentialité de Google</a>.</p>
 
-  <h2>7. Base légale</h2>
+  <h2 id="amici-fr">7. Amis et « Trouve tes amis » (facultatif)</h2>
+  <p>Si vous créez un profil dans la section « Amis », notre serveur (Supabase, projet « tavolata », Francfort, Union européenne) conserve : le nom d'utilisateur et l'avatar que vous choisissez ; si « Me laisser trouver par les autres joueurs » est activé ; la ville du voyage, le niveau et la série de jours ; la plateforme (iOS ou Android), la langue du jeu et la date de votre dernière partie ; qui vous suivez et qui vous suit ; les réactions et cadeaux envoyés et reçus ; les joueurs que vous bloquez et vos signalements. Nous ne demandons ni e-mail, ni mot de passe, ni votre vrai nom. Le profil est lié à votre téléphone par un code aléatoire, dont le serveur ne garde qu'une empreinte (hash).</p>
+  <p>Les autres joueurs voient seulement votre nom d'utilisateur, votre avatar, votre ville, votre niveau et votre série de jours. Si « Me laisser trouver par les autres joueurs » est activé, vous apparaissez dans la liste des joueurs et dans « Joueurs comme toi » ; sinon, seuls ceux qui connaissent votre nom d'utilisateur exact peuvent vous trouver. Il n'y a pas de messages libres : réactions et cadeaux utilisent uniquement des phrases et images déjà présentes dans le jeu.</p>
+  <p>« Trouve tes amis ». <strong>Contacts du téléphone</strong> : seulement si vous touchez le bouton et donnez l'autorisation. Les numéros de votre carnet d'adresses sont transformés sur le téléphone en codes irréversibles (hash SHA-256) et comparés sur le serveur avec ceux des joueurs qui ont choisi « Laisse tes contacts te trouver » : le carnet d'adresses et les codes envoyés ne sont pas conservés. <strong>Game Center</strong> (iPhone et iPad) et <strong>Play Jeux</strong> (Android) : seulement si vous touchez le bouton ; vos identifiants de jeu et ceux de vos amis sont transformés en codes sur le téléphone pour vous montrer les amis qui jouent à Tavolata, et votre code est lié à votre profil pour qu'ils puissent aussi vous trouver. <strong>Votre numéro</strong> est facultatif : si vous l'ajoutez dans votre Profil, il devient un code sur le téléphone et le serveur n'en garde qu'une version protégée par une clé secrète (HMAC). Vous pouvez retirer le numéro et les liaisons à tout moment.</p>
+  <p>Pour la sécurité de la communauté, les noms d'utilisateur passent par un filtre de mots interdits, les signalements nous parviennent sur un canal Discord privé et, après 3 signalements de joueurs différents, le nom est réinitialisé et le profil masqué jusqu'à notre vérification. Des limites quotidiennes sur les recherches, réactions et cadeaux évitent les abus. Les <a href="https://gourbergnine07-source.github.io/tavolata-terms.html#community">règles de la communauté</a> s'appliquent.</p>
+  <p>Base légale et conservation : vous utilisez cette fonction seulement si vous créez un profil (exécution du service que vous demandez) ; la recherche dans les contacts repose sur votre consentement, c'est-à-dire l'autorisation donnée sur votre téléphone. Les données sont conservées jusqu'à la suppression du profil : Amis › Profil › « Supprimer le profil amis » efface immédiatement du serveur le profil et toutes les données liées. Ces données ne sont jamais vendues ni utilisées pour la publicité.</p>
+
+  <h2>8. Base légale</h2>
   <p>Nous traitons les données sur la base de votre consentement (annonces personnalisées et suivi), de l'exécution d'un contrat (achats intégrés) et de notre intérêt légitime (sécurité, prévention de la fraude, annonces non personnalisées, statistiques d'utilisation et rapports de plantage, pour améliorer le jeu et corriger les bugs).</p>
 
-  <h2>8. Conservation</h2>
+  <h2>9. Conservation</h2>
   <p>Les données enregistrées sur votre appareil y restent jusqu'à la désinstallation de l'application. Les données traitées par Google, RevenueCat et Supabase sont conservées selon leurs propres politiques.</p>
 
-  <h2>9. Vos droits</h2>
+  <h2>10. Vos droits</h2>
   <p>Vous avez le droit d'accéder à vos données, de les rectifier, de les supprimer, de vous opposer au traitement et de retirer votre consentement à tout moment. Vous pouvez modifier votre consentement publicitaire dans le jeu sous Réglages › Gérer le consentement, et le suivi dans Réglages iOS › Confidentialité et sécurité › Suivi. Vous pouvez également déposer une plainte auprès de l'autorité de protection des données de votre pays. Pour toute demande, écrivez à <a href="mailto:gourbergnine07@gmail.com">gourbergnine07@gmail.com</a>.</p>
 
-  <h2>10. Enfants</h2>
+  <h2>11. Enfants</h2>
   <p>Tavolata ne s'adresse pas aux enfants de moins de 13 ans et nous ne collectons pas sciemment de données concernant des enfants de cet âge. Si vous pensez qu'un enfant nous a fourni des données, contactez-nous et nous les supprimerons.</p>
 
-  <h2>11. Modifications</h2>
+  <h2>12. Modifications</h2>
   <p>Nous pouvons mettre à jour cette politique. Les modifications seront publiées sur cette page avec une nouvelle date de mise à jour.</p>
-  <p class="updated">Dernière mise à jour : 20 novembre 2026</p>
+  <p class="updated">Dernière mise à jour : 8 décembre 2026</p>
 </section>
 
 <!-- ESPAÑOL -->
@@ -157,7 +178,7 @@
   <p>Tavolata es un juego desarrollado por Gourbergnine Rodrigue Kambire, desarrollador independiente con sede en Italia, responsable del tratamiento de los datos. Contacto: <a href="mailto:gourbergnine07@gmail.com">gourbergnine07@gmail.com</a>.</p>
 
   <h2>2. Datos que no recopilamos</h2>
-  <p>Tavolata no requiere crear una cuenta y no recopila tu nombre, correo electrónico, contactos ni ubicación. Tu progreso (niveles, monedas, tejas, ciudades restauradas) se guarda solo en tu dispositivo. Los mensajes de comentarios y los datos de analíticas descritos en las secciones 5 y 6 son las únicas excepciones.</p>
+  <p>Tavolata no requiere crear una cuenta y no recopila tu nombre, correo electrónico, contactos ni ubicación. Tu progreso (niveles, monedas, tejas, ciudades restauradas) se guarda solo en tu dispositivo. Los mensajes de comentarios y los datos de analíticas descritos en las secciones 5 y 6 son las únicas excepciones. También es una excepción la función opcional «Amigos», descrita en la sección 7.</p>
 
   <h2>3. Publicidad (Google AdMob)</h2>
   <p>Para que el juego siga siendo gratuito, mostramos anuncios a través de Google AdMob. Google puede recopilar el identificador publicitario de tu dispositivo (IDFA, solo si permites el rastreo), la dirección IP, información del dispositivo, tus interacciones con los anuncios y datos de diagnóstico. En la Unión Europea, el Espacio Económico Europeo, el Reino Unido y Suiza te pedimos el consentimiento mediante el formulario de Google antes de mostrar anuncios personalizados. Si lo rechazas, solo verás anuncios no personalizados. Más información: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de privacidad de Google</a> y <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">cómo usa Google los datos de sitios y apps asociados</a>.</p>
@@ -171,21 +192,28 @@
   <h2>6. Analíticas y diagnóstico (Firebase)</h2>
   <p>Usamos Firebase Analytics y Crashlytics de Google para entender cómo se juega (por ejemplo, inicio y fin de un nivel, ciudades desbloqueadas, vídeos con premio vistos, tutoriales completados, compras) y recibir informes sobre los fallos de la app. Son datos pseudónimos, no vinculados a tu nombre ni a tu correo electrónico. Están activos en iOS y, desde la versión 1.0.2, también en Android, para mejorar el juego: permanecen activos con independencia de la elección sobre la publicidad personalizada y no se usan para publicidad. Más información: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de privacidad de Google</a>.</p>
 
-  <h2>7. Base jurídica</h2>
+  <h2 id="amici-es">7. Amigos y «Encuentra a tus amigos» (opcional)</h2>
+  <p>Si creas un perfil en la sección «Amigos», nuestro servidor (Supabase, proyecto «tavolata», Fráncfort, Unión Europea) guarda: el nombre de usuario y el avatar que elijas; si tienes activado «Dejar que otros jugadores me encuentren»; la ciudad del viaje, el nivel y la racha de días; la plataforma (iOS o Android), el idioma del juego y la última vez que jugaste; a quién sigues y quién te sigue; las reacciones y regalos enviados y recibidos; los jugadores que bloqueas y tus denuncias. No pedimos correo electrónico, contraseña ni tu nombre real. El perfil está vinculado a tu teléfono con un código aleatorio, del que el servidor solo guarda una huella (hash).</p>
+  <p>Los demás jugadores solo ven tu nombre de usuario, avatar, ciudad, nivel y racha de días. Si «Dejar que otros jugadores me encuentren» está activado, apareces en la lista de jugadores y en «Jugadores como tú»; si está desactivado, solo te encuentra quien conoce tu nombre de usuario exacto. No hay mensajes libres: las reacciones y los regalos solo usan frases e imágenes que ya están en el juego.</p>
+  <p>«Encuentra a tus amigos». <strong>Contactos del teléfono</strong>: solo si tocas el botón y das el permiso. Los números de tu agenda se convierten en el teléfono en códigos irreversibles (hash SHA-256) y se comparan en el servidor con los de los jugadores que eligieron «Deja que tus contactos te encuentren»: la agenda y los códigos enviados no se guardan. <strong>Game Center</strong> (iPhone y iPad) y <strong>Play Juegos</strong> (Android): solo si tocas el botón; tus identificadores de juego y los de tus amigos se convierten en códigos en el teléfono para mostrarte qué amigos juegan a Tavolata, y tu código se vincula a tu perfil para que ellos también puedan encontrarte. <strong>Tu número</strong> es opcional: si lo añades en tu Perfil, se convierte en un código en el teléfono y el servidor solo guarda una versión protegida con una clave secreta (HMAC). Puedes quitar el número y los vínculos cuando quieras.</p>
+  <p>Para la seguridad de la comunidad, los nombres de usuario pasan por un filtro de palabras prohibidas, las denuncias nos llegan por un canal privado de Discord y, tras 3 denuncias de jugadores distintos, el nombre se restablece y el perfil se oculta hasta que lo revisemos. Los límites diarios de búsquedas, reacciones y regalos evitan abusos. Se aplican las <a href="https://gourbergnine07-source.github.io/tavolata-terms.html#community">normas de la comunidad</a>.</p>
+  <p>Base jurídica y conservación: usas esta función solo si creas un perfil (prestación del servicio que solicitas); la búsqueda en los contactos se basa en tu consentimiento, es decir, el permiso que das en el teléfono. Los datos se conservan hasta que eliminas el perfil: Amigos › Perfil › «Eliminar el perfil de amigos» borra de inmediato del servidor el perfil y todos los datos vinculados. Estos datos nunca se venden ni se usan para publicidad.</p>
+
+  <h2>8. Base jurídica</h2>
   <p>Tratamos los datos sobre la base de tu consentimiento (anuncios personalizados y rastreo), la ejecución de un contrato (compras dentro de la app) y nuestro interés legítimo (seguridad, prevención del fraude, anuncios no personalizados, estadísticas de uso e informes de fallos, para mejorar el juego y corregir errores).</p>
 
-  <h2>8. Conservación</h2>
+  <h2>9. Conservación</h2>
   <p>Los datos guardados en tu dispositivo permanecen allí hasta que desinstales la app. Los datos tratados por Google, RevenueCat y Supabase se conservan según sus propias políticas.</p>
 
-  <h2>9. Tus derechos</h2>
+  <h2>10. Tus derechos</h2>
   <p>Tienes derecho a acceder a tus datos, rectificarlos, eliminarlos, oponerte al tratamiento y retirar tu consentimiento en cualquier momento. Puedes cambiar tu consentimiento publicitario en el juego en Ajustes › Gestionar consentimiento, y el rastreo en Ajustes de iOS › Privacidad y seguridad › Rastreo. También puedes presentar una reclamación ante la autoridad de protección de datos de tu país. Para cualquier solicitud, escribe a <a href="mailto:gourbergnine07@gmail.com">gourbergnine07@gmail.com</a>.</p>
 
-  <h2>10. Menores</h2>
+  <h2>11. Menores</h2>
   <p>Tavolata no está dirigida a menores de 13 años y no recopilamos a sabiendas datos de menores de esa edad. Si crees que un menor nos ha proporcionado datos, contáctanos y los eliminaremos.</p>
 
-  <h2>11. Cambios</h2>
+  <h2>12. Cambios</h2>
   <p>Podemos actualizar esta política. Los cambios se publicarán en esta página con una nueva fecha de actualización.</p>
-  <p class="updated">Última actualización: 20 de noviembre de 2026</p>
+  <p class="updated">Última actualización: 8 de diciembre de 2026</p>
 </section>
 
 <!-- PORTUGUÊS -->
@@ -194,7 +222,7 @@
   <p>Tavolata é um jogo desenvolvido por Gourbergnine Rodrigue Kambire, desenvolvedor independente com sede na Itália, que é o controlador dos dados. Contato: <a href="mailto:gourbergnine07@gmail.com">gourbergnine07@gmail.com</a>.</p>
 
   <h2>2. Dados que não coletamos</h2>
-  <p>Tavolata não exige conta e não coleta seu nome, e-mail, contatos ou localização. Seu progresso no jogo (níveis, moedas, telhas, cidades restauradas) fica salvo apenas no seu aparelho. As mensagens de feedback e os dados de análise descritos nas seções 5 e 6 são as únicas exceções.</p>
+  <p>Tavolata não exige conta e não coleta seu nome, e-mail, contatos ou localização. Seu progresso no jogo (níveis, moedas, telhas, cidades restauradas) fica salvo apenas no seu aparelho. As mensagens de feedback e os dados de análise descritos nas seções 5 e 6 são as únicas exceções. A função opcional «Amigos», descrita na seção 7, também é uma exceção.</p>
 
   <h2>3. Publicidade (Google AdMob)</h2>
   <p>Para manter o jogo gratuito, mostramos anúncios pelo Google AdMob. O Google pode coletar o identificador de publicidade do aparelho (IDFA, só se você permitir o rastreamento), o endereço IP, informações do aparelho, interações com os anúncios e dados de diagnóstico. Na União Europeia, no Espaço Econômico Europeu, no Reino Unido e na Suíça, pedimos seu consentimento pelo formulário do Google antes de mostrar anúncios personalizados. Se você recusar, verá apenas anúncios não personalizados. Saiba mais: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de Privacidade do Google</a> e <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">como o Google usa dados de sites e apps parceiros</a>.</p>
@@ -208,21 +236,28 @@
   <h2>6. Análises e diagnósticos (Firebase)</h2>
   <p>Usamos o Firebase Analytics e o Crashlytics do Google para entender como o jogo é jogado (por exemplo, níveis iniciados e concluídos, cidades desbloqueadas, vídeos com recompensa assistidos, tutoriais concluídos, compras) e para receber relatórios de falhas. São dados pseudônimos, não ligados ao seu nome ou e-mail. Estão ativos no iOS e, desde a versão 1.0.2, também no Android, para melhorar o jogo: continuam ativos independentemente da sua escolha sobre publicidade personalizada e não são usados para publicidade. Saiba mais: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de Privacidade do Google</a>.</p>
 
-  <h2>7. Base legal</h2>
+  <h2 id="amici-pt">7. Amigos e «Encontra os teus amigos» (opcional)</h2>
+  <p>Se você criar um perfil na seção «Amigos», nosso servidor (Supabase, projeto «tavolata», Frankfurt, União Europeia) guarda: o nome de usuário e o avatar que você escolher; se «Deixar que outros jogadores me encontrem» está ativado; a cidade da viagem, o nível e a sequência de dias; a plataforma (iOS ou Android), o idioma do jogo e a última vez que você jogou; quem você segue e quem segue você; as reações e presentes enviados e recebidos; os jogadores que você bloqueia e suas denúncias. Não pedimos e-mail, senha nem seu nome real. O perfil fica ligado ao seu telefone por um código aleatório, do qual o servidor guarda apenas uma impressão (hash).</p>
+  <p>Os outros jogadores veem apenas seu nome de usuário, avatar, cidade, nível e sequência de dias. Se «Deixar que outros jogadores me encontrem» estiver ativado, você aparece na lista de jogadores e em «Jogadores como tu»; se estiver desativado, só encontra você quem sabe seu nome de usuário exato. Não há mensagens livres: reações e presentes usam apenas frases e imagens que já estão no jogo.</p>
+  <p>«Encontra os teus amigos». <strong>Contatos do telefone</strong>: só se você tocar no botão e der a permissão. Os números da sua agenda são transformados no telefone em códigos irreversíveis (hash SHA-256) e comparados no servidor com os dos jogadores que escolheram «Deixa que os teus contactos te encontrem»: a agenda e os códigos enviados não são guardados. <strong>Game Center</strong> (iPhone e iPad) e <strong>Play Jogos</strong> (Android): só se você tocar no botão; os seus identificadores de jogo e os dos seus amigos são transformados em códigos no telefone para mostrar quais amigos jogam Tavolata, e o seu código é ligado ao seu perfil para que eles também possam encontrar você. <strong>Seu número</strong> é opcional: se você o adicionar no Perfil, ele vira um código no telefone e o servidor guarda apenas uma versão protegida por uma chave secreta (HMAC). Você pode remover o número e as ligações quando quiser.</p>
+  <p>Para a segurança da comunidade, os nomes de usuário passam por um filtro de palavras proibidas, as denúncias chegam até nós por um canal privado do Discord e, após 3 denúncias de jogadores diferentes, o nome é redefinido e o perfil ocultado até verificarmos. Limites diários de buscas, reações e presentes ajudam a evitar abusos. Valem as <a href="https://gourbergnine07-source.github.io/tavolata-terms.html#community">regras da comunidade</a>.</p>
+  <p>Base legal e conservação: você usa esta função só se criar um perfil (execução do serviço que você solicita); a busca nos contatos se baseia no seu consentimento, ou seja, a permissão que você dá no telefone. Os dados ficam guardados até você excluir o perfil: Amigos › Perfil › «Eliminar o perfil de amigos» apaga na hora do servidor o perfil e todos os dados ligados. Esses dados nunca são vendidos nem usados para publicidade.</p>
+
+  <h2>8. Base legal</h2>
   <p>Tratamos os dados com base no seu consentimento (anúncios personalizados e rastreamento), na execução de um contrato (compras no app) e no nosso interesse legítimo (segurança, prevenção de fraudes, anúncios não personalizados, estatísticas de uso e relatórios de falhas, para melhorar o jogo e corrigir erros).</p>
 
-  <h2>8. Conservação</h2>
+  <h2>9. Conservação</h2>
   <p>Os dados salvos no seu aparelho ficam lá até você desinstalar o app. Os dados tratados pelo Google, RevenueCat e Supabase são conservados de acordo com as políticas de cada um.</p>
 
-  <h2>9. Seus direitos</h2>
+  <h2>10. Seus direitos</h2>
   <p>Você tem o direito de acessar, corrigir e excluir seus dados, de se opor ao tratamento e de retirar seu consentimento a qualquer momento. Você pode alterar o consentimento para anúncios no jogo em Ajustes › Gerenciar consentimento de privacidade, e o rastreamento em Ajustes do iOS › Privacidade e Segurança › Rastreamento. Você também pode apresentar uma reclamação à autoridade de proteção de dados do seu país. Para qualquer pedido, escreva para <a href="mailto:gourbergnine07@gmail.com">gourbergnine07@gmail.com</a>.</p>
 
-  <h2>10. Crianças</h2>
+  <h2>11. Crianças</h2>
   <p>Tavolata não é destinado a crianças menores de 13 anos, e não coletamos intencionalmente dados de crianças abaixo dessa idade. Se você acredita que uma criança nos forneceu dados, fale conosco e vamos excluí-los.</p>
 
-  <h2>11. Alterações</h2>
+  <h2>12. Alterações</h2>
   <p>Podemos atualizar esta política. As alterações serão publicadas nesta página com uma nova data de atualização.</p>
-  <p class="updated">Última atualização: 20 de novembro de 2026</p>
+  <p class="updated">Última atualização: 8 de dezembro de 2026</p>
 </section>
 
 <!-- DEUTSCH -->
@@ -231,7 +266,7 @@
   <p>Tavolata ist ein Spiel von Gourbergnine Rodrigue Kambire, einem unabhängigen Entwickler mit Sitz in Italien, der Verantwortlicher für die Datenverarbeitung ist. Kontakt: <a href="mailto:gourbergnine07@gmail.com">gourbergnine07@gmail.com</a>.</p>
 
   <h2>2. Daten, die wir nicht erheben</h2>
-  <p>Tavolata braucht kein Konto und erhebt weder deinen Namen noch deine E-Mail-Adresse, Kontakte oder deinen Standort. Dein Spielfortschritt (Level, Münzen, Dachziegel, restaurierte Städte) wird nur auf deinem Gerät gespeichert. Die einzigen Ausnahmen sind Feedback-Nachrichten und die in den Abschnitten 5 und 6 beschriebenen Analysedaten.</p>
+  <p>Tavolata braucht kein Konto und erhebt weder deinen Namen noch deine E-Mail-Adresse, Kontakte oder deinen Standort. Dein Spielfortschritt (Level, Münzen, Dachziegel, restaurierte Städte) wird nur auf deinem Gerät gespeichert. Die einzigen Ausnahmen sind Feedback-Nachrichten und die in den Abschnitten 5 und 6 beschriebenen Analysedaten. Ebenfalls eine Ausnahme ist die freiwillige Funktion „Freunde“, beschrieben in Abschnitt 7.</p>
 
   <h2>3. Werbung (Google AdMob)</h2>
   <p>Damit das Spiel kostenlos bleibt, zeigen wir Werbung über Google AdMob. Google kann die Werbe-ID deines Geräts (IDFA, nur wenn du Tracking erlaubst), die IP-Adresse, Geräteinformationen, Interaktionen mit Anzeigen und Diagnosedaten erheben. In der Europäischen Union, im Europäischen Wirtschaftsraum, im Vereinigten Königreich und in der Schweiz bitten wir dich über das Einwilligungsformular von Google um deine Zustimmung, bevor wir personalisierte Werbung zeigen. Wenn du ablehnst, siehst du nur nicht personalisierte Werbung. Mehr dazu: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Datenschutzerklärung von Google</a> und <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">wie Google Daten von Partner-Websites und -Apps verwendet</a>.</p>
@@ -245,21 +280,28 @@
   <h2>6. Analyse und Diagnose (Firebase)</h2>
   <p>Wir nutzen Firebase Analytics und Crashlytics von Google, um zu verstehen, wie das Spiel gespielt wird (zum Beispiel gestartete und abgeschlossene Level, freigeschaltete Städte, angesehene Belohnungsvideos, abgeschlossene Tutorials, Käufe), und um Absturzberichte zu erhalten. Es handelt sich um pseudonyme Daten, die nicht mit deinem Namen oder deiner E-Mail-Adresse verknüpft sind. Sie sind unter iOS und seit Version 1.0.2 auch unter Android aktiv, um das Spiel zu verbessern: Sie bleiben unabhängig von deiner Wahl zu personalisierter Werbung aktiv und werden nicht für Werbung genutzt. Mehr dazu: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Datenschutzerklärung von Google</a>.</p>
 
-  <h2>7. Rechtsgrundlage</h2>
+  <h2 id="amici-de">7. Freunde und „Finde deine Freunde“ (freiwillig)</h2>
+  <p>Wenn du im Bereich „Freunde“ ein Profil erstellst, speichert unser Server (Supabase, Projekt „tavolata“, Frankfurt, Europäische Union): den Benutzernamen und den Avatar, die du wählst; ob „Andere Spieler dürfen mich finden“ eingeschaltet ist; die Stadt deiner Reise, dein Level und deine Tagesserie; die Plattform (iOS oder Android), die Spielsprache und wann du zuletzt gespielt hast; wem du folgst und wer dir folgt; gesendete und empfangene Reaktionen und Geschenke; die Spieler, die du blockierst, und deine Meldungen. Wir fragen nicht nach E-Mail, Passwort oder deinem echten Namen. Das Profil ist über einen zufälligen Code mit deinem Telefon verbunden; der Server speichert davon nur einen Fingerabdruck (Hash).</p>
+  <p>Andere Spieler sehen nur Benutzername, Avatar, Stadt, Level und Tagesserie. Ist „Andere Spieler dürfen mich finden“ eingeschaltet, erscheinst du in der Spielerliste und unter „Spieler wie du“; ist es aus, findet dich nur, wer deinen genauen Benutzernamen kennt. Es gibt keine freien Nachrichten: Reaktionen und Geschenke verwenden nur Sätze und Bilder, die bereits im Spiel sind.</p>
+  <p>„Finde deine Freunde“. <strong>Telefonkontakte</strong>: nur wenn du auf die Schaltfläche tippst und die Berechtigung erteilst. Die Nummern in deinem Adressbuch werden auf dem Telefon in nicht umkehrbare Codes (SHA-256-Hashes) umgewandelt und auf dem Server mit denen der Spieler verglichen, die „Lass dich von deinen Kontakten finden“ gewählt haben: Adressbuch und gesendete Codes werden nicht gespeichert. <strong>Game Center</strong> (iPhone und iPad) und <strong>Play Spiele</strong> (Android): nur wenn du auf die Schaltfläche tippst; deine Spiel-IDs und die deiner Freunde werden auf dem Telefon in Codes umgewandelt, um dir zu zeigen, welche Freunde Tavolata spielen, und dein Code wird mit deinem Profil verknüpft, damit sie dich auch finden. <strong>Deine Telefonnummer</strong> ist freiwillig: Wenn du sie im Profil angibst, wird sie auf dem Telefon zu einem Code, und der Server speichert nur eine mit einem geheimen Schlüssel geschützte Version (HMAC). Du kannst die Nummer und die Verknüpfungen jederzeit entfernen.</p>
+  <p>Zum Schutz der Community laufen Benutzernamen durch einen Filter für verbotene Wörter, Meldungen erreichen uns über einen privaten Discord-Kanal, und nach 3 Meldungen verschiedener Spieler wird der Name zurückgesetzt und das Profil ausgeblendet, bis wir es prüfen. Tägliche Grenzen für Suchen, Reaktionen und Geschenke verhindern Missbrauch. Es gelten die <a href="https://gourbergnine07-source.github.io/tavolata-terms.html#community">Community-Regeln</a>.</p>
+  <p>Rechtsgrundlage und Speicherdauer: Du nutzt diese Funktion nur, wenn du ein Profil erstellst (Erbringung des von dir gewünschten Dienstes); die Suche in den Kontakten beruht auf deiner Einwilligung, also der Berechtigung, die du auf dem Telefon erteilst. Die Daten bleiben gespeichert, bis du das Profil löschst: Freunde › Profil › „Freundesprofil löschen“ löscht das Profil und alle verknüpften Daten sofort vom Server. Diese Daten werden nie verkauft oder für Werbung verwendet.</p>
+
+  <h2>8. Rechtsgrundlage</h2>
   <p>Wir verarbeiten Daten auf Grundlage deiner Einwilligung (personalisierte Werbung und Tracking), der Erfüllung eines Vertrags (In-App-Käufe) und unseres berechtigten Interesses (Sicherheit, Betrugsvermeidung, nicht personalisierte Werbung, Nutzungsstatistiken und Absturzberichte, um das Spiel zu verbessern und Fehler zu beheben).</p>
 
-  <h2>8. Speicherdauer</h2>
+  <h2>9. Speicherdauer</h2>
   <p>Auf deinem Gerät gespeicherte Daten bleiben dort, bis du die App deinstallierst. Daten, die Google, RevenueCat und Supabase verarbeiten, werden nach deren eigenen Richtlinien aufbewahrt.</p>
 
-  <h2>9. Deine Rechte</h2>
+  <h2>10. Deine Rechte</h2>
   <p>Du hast das Recht auf Auskunft, Berichtigung und Löschung deiner Daten, auf Widerspruch gegen die Verarbeitung und darauf, deine Einwilligung jederzeit zu widerrufen. Deine Einwilligung zur Werbung änderst du im Spiel unter Einstellungen › Datenschutz-Einwilligung verwalten, das Tracking unter iOS-Einstellungen › Datenschutz & Sicherheit › Tracking. Du kannst dich außerdem bei deiner Datenschutzaufsichtsbehörde beschweren. Für alle Anfragen schreib an <a href="mailto:gourbergnine07@gmail.com">gourbergnine07@gmail.com</a>.</p>
 
-  <h2>10. Kinder</h2>
+  <h2>11. Kinder</h2>
   <p>Tavolata richtet sich nicht an Kinder unter 13 Jahren, und wir erheben wissentlich keine Daten von Kindern unter diesem Alter. Wenn du glaubst, dass ein Kind uns Daten gegeben hat, kontaktiere uns und wir löschen sie.</p>
 
-  <h2>11. Änderungen</h2>
+  <h2>12. Änderungen</h2>
   <p>Wir können diese Datenschutzerklärung aktualisieren. Änderungen werden auf dieser Seite mit einem neuen Aktualisierungsdatum veröffentlicht.</p>
-  <p class="updated">Zuletzt aktualisiert: 20. November 2026</p>
+  <p class="updated">Zuletzt aktualisiert: 8. Dezember 2026</p>
 </section>
 
 <!-- 日本語 -->
@@ -268,7 +310,7 @@
   <p>Tavolataは、イタリアを拠点とする個人開発者Gourbergnine Rodrigue Kambireが開発したゲームで、同開発者がデータの管理者です。連絡先：<a href="mailto:gourbergnine07@gmail.com">gourbergnine07@gmail.com</a></p>
 
   <h2>2. 収集しないデータ</h2>
-  <p>Tavolataはアカウント不要で、名前、メールアドレス、連絡先、位置情報を収集しません。ゲームの進行状況（レベル、コイン、瓦、修復した街）はお使いの端末にのみ保存されます。例外は、フィードバックメッセージと、第5項・第6項に記載する分析データだけです。</p>
+  <p>Tavolataはアカウント不要で、名前、メールアドレス、連絡先、位置情報を収集しません。ゲームの進行状況（レベル、コイン、瓦、修復した街）はお使いの端末にのみ保存されます。例外は、フィードバックメッセージと、第5項・第6項に記載する分析データだけです。任意の機能「フレンド」（第7項）も例外です。</p>
 
   <h2>3. 広告（Google AdMob）</h2>
   <p>ゲームを無料で提供するため、Google AdMobを通じて広告を表示します。Googleは、端末の広告識別子（IDFA：トラッキングを許可した場合のみ）、IPアドレス、端末情報、広告とのやり取り、診断データを収集することがあります。欧州連合、欧州経済領域、英国、スイスでは、パーソナライズ広告を表示する前にGoogleの同意フォームで同意をお願いしています。同意しない場合は、パーソナライズされていない広告のみが表示されます。詳しくは<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Googleのプライバシーポリシー</a>と<a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Googleによるパートナーのサイトやアプリのデータの使用</a>をご覧ください。</p>
@@ -282,21 +324,28 @@
   <h2>6. 分析と診断（Firebase）</h2>
   <p>ゲームの遊ばれ方（レベルの開始と完了、解放された街、視聴した報酬動画、完了したチュートリアル、購入など）を把握し、クラッシュレポートを受け取るために、GoogleのFirebase AnalyticsとCrashlyticsを使用しています。これらは仮名化されたデータで、名前やメールアドレスとは結びつきません。ゲーム改善のため、iOSで、またバージョン1.0.2からはAndroidでも有効です。パーソナライズ広告に関する選択にかかわらず有効で、広告には使用しません。詳しくは<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Googleのプライバシーポリシー</a>をご覧ください。</p>
 
-  <h2>7. 法的根拠</h2>
+  <h2 id="amici-ja">7. フレンドと「友だちを探す」（任意）</h2>
+  <p>「フレンド」でプロフィールを作成すると、当社のサーバー（Supabase、プロジェクト「tavolata」、フランクフルト、EU）に次の情報が保存されます：選んだユーザー名とアバター、「ほかのプレイヤーに見つけてもらう」のオン／オフ、旅の街・レベル・連続日数、プラットフォーム（iOSまたはAndroid）、ゲームの言語、最後に遊んだ日時、フォローしている人とフォロワー、送受信したリアクションとプレゼント、ブロックしたプレイヤーと報告。メールアドレス、パスワード、本名は求めません。プロフィールはランダムなコードで端末に結び付けられ、サーバーにはそのハッシュだけが保存されます。</p>
+  <p>ほかのプレイヤーに見えるのは、ユーザー名、アバター、街、レベル、連続日数だけです。「ほかのプレイヤーに見つけてもらう」がオンならプレイヤー一覧と「あなたに近いプレイヤー」に表示され、オフなら正確なユーザー名を知っている人だけがあなたを見つけられます。自由入力のメッセージはなく、リアクションとプレゼントはゲーム内にある決まった言葉と画像だけを使います。</p>
+  <p>「友だちを探す」。<strong>端末の連絡先</strong>：ボタンをタップして許可した場合のみ。連絡先の電話番号は端末上で元に戻せないコード（SHA-256ハッシュ）に変換され、「連絡先から見つけてもらう」を選んだプレイヤーのコードとサーバーで照合されます。連絡先と送信したコードは保存されません。<strong>Game Center</strong>（iPhone・iPad）と<strong>Play ゲーム</strong>（Android）：ボタンをタップした場合のみ。あなたと友だちのゲームIDを端末上でコードに変換し、Tavolataで遊んでいる友だちを表示します。また、友だちもあなたを見つけられるよう、あなたのコードをプロフィールに結び付けます。<strong>電話番号</strong>の登録は任意です。プロフィールで登録すると端末上でコードに変換され、サーバーには秘密鍵で保護した形（HMAC）だけが保存されます。番号と連携はいつでも解除できます。</p>
+  <p>コミュニティの安全のため、ユーザー名は禁止語フィルターを通り、報告は非公開のDiscordチャンネルに届きます。異なるプレイヤーから3件の報告があると、確認するまで名前がリセットされプロフィールが非表示になります。検索、リアクション、プレゼントには1日の上限があり、乱用を防ぎます。<a href="https://gourbergnine07-source.github.io/tavolata-terms.html#community">コミュニティルール</a>が適用されます。</p>
+  <p>法的根拠と保存期間：この機能はプロフィールを作成した場合にのみ利用されます（ご依頼いただいたサービスの提供）。連絡先の検索はあなたの同意（端末での許可）に基づきます。データはプロフィールを削除するまで保存されます。フレンド › プロフィール › 「フレンドプロフィールを削除」で、プロフィールと関連するすべてのデータがサーバーからすぐに削除されます。これらのデータを販売したり広告に使ったりすることはありません。</p>
+
+  <h2>8. 法的根拠</h2>
   <p>データは、あなたの同意（パーソナライズ広告とトラッキング）、契約の履行（アプリ内課金）、および私たちの正当な利益（セキュリティ、不正防止、パーソナライズされていない広告、利用統計とクラッシュレポートによるゲームの改善と不具合の修正）に基づいて処理します。</p>
 
-  <h2>8. 保存期間</h2>
+  <h2>9. 保存期間</h2>
   <p>端末に保存されたデータは、アプリを削除するまで端末に残ります。Google、RevenueCat、Supabaseが処理するデータは、各社のポリシーに従って保存されます。</p>
 
-  <h2>9. あなたの権利</h2>
+  <h2>10. あなたの権利</h2>
   <p>あなたには、自分のデータへのアクセス、訂正、削除を求める権利、処理に異議を唱える権利、いつでも同意を撤回する権利があります。広告への同意はゲーム内の 設定 › プライバシーの同意を管理 から、トラッキングはiOSの 設定 › プライバシーとセキュリティ › トラッキング から変更できます。お住まいの国のデータ保護機関に苦情を申し立てることもできます。ご要望は<a href="mailto:gourbergnine07@gmail.com">gourbergnine07@gmail.com</a>までお寄せください。</p>
 
-  <h2>10. お子さまについて</h2>
+  <h2>11. お子さまについて</h2>
   <p>Tavolataは13歳未満のお子さまを対象としておらず、13歳未満のお子さまのデータを意図的に収集することはありません。お子さまがデータを提供したと思われる場合はご連絡ください。削除いたします。</p>
 
-  <h2>11. 変更</h2>
+  <h2>12. 変更</h2>
   <p>このポリシーは更新されることがあります。変更はこのページに新しい更新日とともに掲載します。</p>
-  <p class="updated">最終更新日：2026年11月20日</p>
+  <p class="updated">最終更新日：2026年12月8日</p>
 </section>
 
 <!-- 繁體中文 -->
@@ -305,7 +354,7 @@
   <p>Tavolata 是由 Gourbergnine Rodrigue Kambire 開發的遊戲，他是位於義大利的獨立開發者，也是資料控管者。聯絡方式：<a href="mailto:gourbergnine07@gmail.com">gourbergnine07@gmail.com</a>。</p>
 
   <h2>2. 我們不收集的資料</h2>
-  <p>Tavolata 不需要帳號，也不會收集你的姓名、電子郵件、聯絡人或位置。你的遊戲進度（關卡、金幣、瓦片、已修復的城市）只儲存在你的裝置上。唯一的例外是意見回饋訊息，以及第 5、6 節所述的分析資料。</p>
+  <p>Tavolata 不需要帳號，也不會收集你的姓名、電子郵件、聯絡人或位置。你的遊戲進度（關卡、金幣、瓦片、已修復的城市）只儲存在你的裝置上。唯一的例外是意見回饋訊息，以及第 5、6 節所述的分析資料。選用功能「好友」（第 7 節）也是例外。</p>
 
   <h2>3. 廣告（Google AdMob）</h2>
   <p>為了讓遊戲保持免費，我們透過 Google AdMob 顯示廣告。Google 可能會收集你裝置的廣告識別碼（IDFA，僅在你允許追蹤時）、IP 位址、裝置資訊、與廣告的互動及診斷資料。在歐盟、歐洲經濟區、英國和瑞士，我們會在顯示個人化廣告前，透過 Google 的同意表單徵求你的同意。如果你拒絕，只會看到非個人化廣告。了解更多：<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 隱私權政策</a>，以及<a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Google 如何使用合作夥伴網站和 App 的資料</a>。</p>
@@ -319,21 +368,28 @@
   <h2>6. 分析與診斷（Firebase）</h2>
   <p>我們使用 Google 的 Firebase Analytics 和 Crashlytics 來了解遊戲的遊玩方式（例如開始和完成的關卡、解鎖的城市、觀看的獎勵影片、完成的教學、購買），並接收當機報告。這些是假名化資料，不會與你的姓名或電子郵件連結。為了改進遊戲，它們在 iOS 上啟用，自 1.0.2 版起在 Android 上也啟用：無論你對個人化廣告的選擇為何都會保持啟用，且不會用於廣告。了解更多：<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 隱私權政策</a>。</p>
 
-  <h2>7. 法律依據</h2>
+  <h2 id="amici-zh">7. 好友與「尋找你的朋友」（選用）</h2>
+  <p>如果你在「好友」中建立個人檔案，我們的伺服器（Supabase，專案「tavolata」，位於歐盟的法蘭克福）會保存：你選擇的使用者名稱和頭像；是否開啟「讓其他玩家找到我」；旅程所在城市、關卡和連續天數；平台（iOS 或 Android）、遊戲語言和最後一次遊玩時間；你追蹤的人和追蹤你的人；送出和收到的反應與禮物；你封鎖的玩家和你的檢舉。我們不會要求電子郵件、密碼或你的真實姓名。個人檔案以一組隨機代碼與你的手機連結，伺服器只保存其雜湊值。</p>
+  <p>其他玩家只能看到你的使用者名稱、頭像、城市、關卡和連續天數。開啟「讓其他玩家找到我」時，你會出現在玩家列表和「和你相似的玩家」中；關閉時，只有知道你完整使用者名稱的人才能找到你。遊戲中沒有自由輸入的訊息：反應和禮物只使用遊戲內既有的句子和圖片。</p>
+  <p>「尋找你的朋友」。<strong>手機通訊錄</strong>：只有在你點按鈕並給予權限時才會使用。通訊錄中的電話號碼會在手機上轉換成不可逆的代碼（SHA-256 雜湊），並在伺服器上與選擇「讓聯絡人找到你」的玩家比對：通訊錄和送出的代碼都不會被保存。<strong>Game Center</strong>（iPhone 和 iPad）與 <strong>Play 遊戲</strong>（Android）：只有在你點按鈕時才會使用；你和朋友的遊戲 ID 會在手機上轉換成代碼，用來顯示哪些朋友在玩 Tavolata，你的代碼也會連結到你的個人檔案，讓他們也能找到你。<strong>你的電話號碼</strong>是選填的：如果你在個人檔案中加入，它會在手機上變成代碼，伺服器只保存以秘密金鑰保護的版本（HMAC）。你可以隨時移除號碼和連結。</p>
+  <p>為了社群安全，使用者名稱會經過禁用字詞過濾，檢舉會送到私人的 Discord 頻道；收到 3 位不同玩家的檢舉後，在我們確認之前，名稱會被重設、個人檔案會被隱藏。搜尋、反應和禮物都有每日上限，以防濫用。適用<a href="https://gourbergnine07-source.github.io/tavolata-terms.html#community">社群規範</a>。</p>
+  <p>法律依據與保存期間：只有在你建立個人檔案時才會使用此功能（提供你要求的服務）；通訊錄搜尋則以你的同意為依據，也就是你在手機上給予的權限。資料會保存到你刪除個人檔案為止：好友 › 個人檔案 › 「刪除好友個人檔案」會立即從伺服器刪除個人檔案及所有相關資料。這些資料絕不會被出售或用於廣告。</p>
+
+  <h2>8. 法律依據</h2>
   <p>我們根據你的同意（個人化廣告與追蹤）、契約的履行（App 內購買）以及我們的正當利益（安全、防止詐欺、非個人化廣告、使用統計與當機報告，用於改進遊戲和修正錯誤）處理資料。</p>
 
-  <h2>8. 保存期間</h2>
+  <h2>9. 保存期間</h2>
   <p>儲存在你裝置上的資料會保留到你解除安裝 App 為止。Google、RevenueCat 和 Supabase 處理的資料依其各自的政策保存。</p>
 
-  <h2>9. 你的權利</h2>
+  <h2>10. 你的權利</h2>
   <p>你有權存取、更正和刪除你的資料，有權反對處理，並可隨時撤回同意。你可以在遊戲的 設定 › 管理隱私權同意 中變更廣告同意，並在 iOS 的 設定 › 隱私權與安全性 › 追蹤 中變更追蹤設定。你也可以向你所在地的資料保護機關提出申訴。如有任何要求，請寫信至 <a href="mailto:gourbergnine07@gmail.com">gourbergnine07@gmail.com</a>。</p>
 
-  <h2>10. 兒童</h2>
+  <h2>11. 兒童</h2>
   <p>Tavolata 並非以 13 歲以下兒童為對象，我們也不會在知情的情況下收集未滿此年齡兒童的資料。如果你認為有兒童向我們提供了資料，請與我們聯絡，我們會將其刪除。</p>
 
-  <h2>11. 變更</h2>
+  <h2>12. 變更</h2>
   <p>我們可能會更新本政策。變更將公布在此頁面，並附上新的更新日期。</p>
-  <p class="updated">最後更新：2026 年 11 月 20 日</p>
+  <p class="updated">最後更新：2026 年 12 月 8 日</p>
 </section>
 
 </main>
