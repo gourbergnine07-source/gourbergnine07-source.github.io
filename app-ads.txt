@@ -1,5 +1,6 @@
 google.com, pub-7245682186872516, DIRECT, f08c47fec0942fa0
 vungle.com, 6b1995afd5196683404ff5bd, DIRECT, c107d686becd2d77
+pangleglobal.com, 5048389, DIRECT
 # Unity Ads (Tavolata, mediazione AdMob) — elenco ufficiale dal pannello Unity, 14/12/2026
 google.com, pub-1682595508078257, RESELLER, f08c47fec0942fa0
 google.com, pub-2923085774557613, RESELLER, f08c47fec0942fa0
